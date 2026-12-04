@@ -64124,10 +64124,11 @@
             "name": "Labor of Love",
             "nameCN": "乐在其中",
             "nameJP": "幸せの秘密",
+            "nameKR": "즐거움 속에서",
             "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Mapleflame: increases Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Mapleflame deals Skill DMG, increases the target's Ignis Skill DMG Taken by <color=#ec6d21>{3}</color> and Ignis Auto Attack DMG Taken by <color=#ec6d21>{4}</color> for {5}s.",
             "descCN": "主控角色获得护盾时，火系均衡角色获得「枫火」：火系伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。\u000b附带「枫火」的角色造成技能伤害时，使目标受到火系技能伤害提升<color=#ec6d21>{3}</color>，受到火系普攻伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。",
             "descJP": "主力巡遊者がシールドを獲得した時、火属性のバランサー巡遊者は楓火を獲得する。楓火：{2}秒間、火属性ダメージが<color=#ec6d21>{1}</color>増加する。\u000b楓火を保有する巡遊者がスキルダメージを与えた時、{5}秒間、その敵の火属性のスキル被ダメージが<color=#ec6d21>{3}</color>、火属性の通常攻撃被ダメージが<color=#ec6d21>{4}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "메인 캐릭터가 보호막을 획득하면, 불 속성 밸런스 캐릭터가 「단풍 불꽃」을 획득해 불 속성 피해가 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속된다. \u000b「단풍 불꽃」을 보유한 캐릭터가 스킬 피해를 입히면, 목표가 받는 불 속성 스킬 피해가 <color=#ec6d21>{3}</color> 증가하고, 받는 불 속성 일반 공격 피해가 <color=#ec6d21>{4}</color> 증가한다. {5}초간 지속된다.",
             "effectType": [
                 "Ignis DMG (base)",
                 "ELEMENTTYPE_:(Ignis) Skill DMG Taken",
@@ -64148,10 +64149,11 @@
             "name": "Maple Waltz",
             "nameCN": "红枫漫舞",
             "nameJP": "舞い散る楓葉",
+            "nameKR": "단풍의 춤",
             "desc": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bAfter an Ignis Versatile Trekker deals Skill DMG, increases Skill Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{2}</color> for {3}s.\u000bAfter an Ignis Versatile Trekker deals Auto Attack DMG, increases Auto Attack Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{4}</color> for {5}s.",
             "descCN": "全队火系伤害提升<color=#ec6d21>{1}</color>。\u000b火系均衡角色造成技能伤害后，队伍内火系角色和花令旅团成员造成的技能暴击伤害提升<color=#ec6d21>{2}</color>，持续{3}秒。\u000b火系均衡角色造成普攻伤害后，队伍内火系角色和花令旅团成员造成的普攻暴击伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。",
             "descJP": "チーム全体の火属性ダメージが<color=#ec6d21>{1}</color>増加する。\u000b火属性のバランサー巡遊者がスキルダメージを与えた時、{3}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者のスキル会心ダメージが<color=#ec6d21>{2}</color>増加する。\u000b火属性のバランサー巡遊者が通常攻撃ダメージを与えた時、{5}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者の通常攻撃会心ダメージが<color=#ec6d21>{4}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "팀 전체의 불 속성 피해가 <color=#ec6d21>{1}</color> 증가한다. \u000b불 속성 밸런스 캐릭터가 스킬 피해를 입힌 후, 팀 내 불 속성 캐릭터와 하나사키 여단 인원이 입히는 스킬 치명타 피해가 <color=#ec6d21>{2}</color> 증가한다. {3}초간 지속된다. \u000b불 속성 밸런스 캐릭터가 일반 공격 피해를 입힌 후, 팀 내 불 속성 캐릭터와 하나사키 여단 인원이 입히는 일반 공격 치명타 피해가 <color=#ec6d21>{4}</color> 증가한다. {5}초간 지속된다.",
             "effectType": [
                 "Skill Crit DMG (base)",
                 "Normal Attack Crit DMG (base)",
@@ -64193,10 +64195,11 @@
             "name": "Tapestry of Flame",
             "nameCN": "炽焰锦簇",
             "nameJP": "咲き誇る炎",
+            "nameKR": "거센 불길의 꽃무리",
             "desc": "When a Versatile Trekker gains Mapleflame, increases Auto Attack and Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
             "descCN": "均衡角色获得「枫火」时，队伍内火系角色和花令旅团成员造成的普攻和技能伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。",
             "descJP": "バランサー巡遊者が楓火を獲得した時、{2}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者が与える通常攻撃ダメージとスキルダメージが<color=#ec6d21>{1}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "밸런스 캐릭터가 「단풍 불꽃」을 획득하면, 팀 내 불 속성 캐릭터와 하나사키 여단 인원이 입히는 일반 공격과 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속된다.",
             "effectType": [
                 "Auto Attack DMG (base)",
                 "Skill DMG (base)"
@@ -64755,10 +64758,11 @@
             "name": "Welcome Home",
             "nameCN": "欢迎回家",
             "nameJP": "おかえりなさい",
+            "nameKR": "어서 와",
             "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Hearthfire: increases ATK by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Hearthfire deals Auto Attack DMG, increases the Ignis Main Trekker's Skill DMG by <color=#ec6d21>{3}</color> for {4}s.",
             "descCN": "主控角色获得护盾时，火系均衡角色获得「炬火」：攻击力提升<color=#ec6d21>{1}</color>，持续{2}秒。\u000b附带「炬火」的角色造成普攻伤害时，火系主控角色造成的技能伤害提升<color=#ec6d21>{3}</color>，持续{4}秒。",
             "descJP": "主力巡遊者がシールドを獲得した時、火属性のバランサー巡遊者は炬火を獲得する。\u000b炬火：{2}秒間、攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000b炬火を保有する巡遊者が通常攻撃ダメージを与えた時、{4}秒間、火属性の主力巡遊者が与えるスキルダメージが<color=#ec6d21>{3}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "메인 캐릭터가 보호막을 획득하면, 불 속성 밸런스 캐릭터가 「횃불」을 획득해 공격력이 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속된다. \u000b「횃불」을 보유한 캐릭터가 일반 공격 피해를 입히면, 불 속성 메인 캐릭터가 입히는 스킬 피해가 <color=#ec6d21>{3}</color> 증가한다. {4}초간 지속된다.",
             "effectType": [
                 "ATK (%)",
                 "ELEMENTTYPE_:(Ignis) Skill DMG"
@@ -64778,10 +64782,11 @@
             "name": "Kindled as One",
             "nameCN": "聚火成炬",
             "nameJP": "炎を束ねて",
+            "nameKR": "불씨 모여 횃불이 되어",
             "desc": "Increases ATK of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color>.\u000bHearthfire gains an additional effect: increases Auto Attack DMG by <color=#ec6d21>{2}</color>.",
             "descCN": "队伍中火系角色和花令旅团成员攻击力提升<color=#ec6d21>{1}</color>。\u000b「炬火」获得额外效果：普攻伤害提升<color=#ec6d21>{2}</color>。",
             "descJP": "チーム内の火属性巡遊者と「花咲旅団」巡遊者の攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000b炬火に追加効果が付与される：自身の通常攻撃ダメージが<color=#ec6d21>{2}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "팀 내 불 속성 캐릭터와 하나사키 여단 인원의 공격력이 <color=#ec6d21>{1}</color> 증가한다. \u000b「횃불」이 추가 효과를 획득해 일반 공격 피해가 <color=#ec6d21>{2}</color> 증가한다.",
             "effectType": [
                 "ATK (%)",
                 "ELEMENTTYPE_:(Ignis) Auto Attack DMG"
@@ -64822,10 +64827,11 @@
             "name": "Guiding Hearthlight",
             "nameCN": "灯火归途",
             "nameJP": "帰路を照らす灯",
+            "nameKR": "등불의 귀로",
             "desc": "When a Versatile Trekker gains Hearthfire, increases Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
             "descCN": "均衡角色获得「炬火」时，队伍内火系角色和花令旅团成员造成的技能伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。",
             "descJP": "バランサー巡遊者が炬火を獲得した時、{2}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者が与えるスキルダメージが<color=#ec6d21>{1}</color>増加する。",
-            "descKR": "undefined",
+            "descKR": "밸런스 캐릭터가 「횃불」을 획득하면, 팀 내 불 속성 캐릭터와 하나사키 여단 인원이 입히는 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속된다.",
             "effectType": [
                 "Skill DMG (base)"
             ],
