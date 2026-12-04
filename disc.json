@@ -37613,7 +37613,7 @@
             "nameKR": "평범한 용기",
             "desc": "Increases Umbra Trekkers' Skill and Ultimate DMG dealt to normal targets by <color=#ec6d21>{1}</color>.\u000bAfter the battle begins, for {2} normal targets killed in total, increases Umbra Trekkers' Skill and Ultimate DMG dealt to elite or higher-tier targets by {3}.",
             "descCN": "队伍中暗系角色对普通目标造成技能和绝招伤害提升<color=#ec6d21>{1}</color>。\u000b战斗开始后，累计消灭{2}个普通目标，队伍中暗系角色对精英及以上目标造成技能和绝招伤害提升{3}。",
-            "descJP": "チーム内の闇属性巡遊者の、ノーマル敵へのスキルダメージと必殺技ダメージが<color=#ec6d21>{1}</color>増加する。\u000b戦闘開始後、敵を{2}体撃破すると、チーム内の闇属性巡遊者の、エリート以上の敵へのスキルダメージと必殺技ダメージが{3}増加する。",
+            "descJP": "チーム内の闇属性巡遊者の、ノーマル敵へのスキルダメージと必殺技ダメージが<color=#ec6d21>{1}</color>増加する。\u000b戦闘開始後、ノーマル敵を{2}体撃破すると、チーム内の闇属性巡遊者の、エリート以上の敵へのスキルダメージと必殺技ダメージが{3}増加する。",
             "descKR": "팀 내 어둠 속성 캐릭터가 일반 목표에게 입히는 스킬과 필살기 피해가 <color=#ec6d21>{1}</color> 증가한다. \u000b전투 시작 후, 일반 목표를 {2}명 처치하면 팀 내 어둠 속성 캐릭터가 정예 이상 목표에게 입히는 스킬과 필살기 피해가 {3} 증가한다.",
             "effectType": [],
             "addAttrType": [
@@ -41357,7 +41357,7 @@
             "nameKR": "고양이의 보물",
             "desc": "When the Ignis Main Trekker casts a skill, increases own Skill DMG by <color=#ec6d21>{1}</color> for 9s and grants 1 stack of Dark Evil Eye for 9s, stacking up to 3 times.\u000bWhen the Ignis Main Trekker deals Skill DMG, 1/2/3 stacks of Dark Evil Eye increase Ignis Skill DMG taken by the target by <color=#ec6d21>{2}</color>/<color=#ec6d21>{3}</color>/<color=#ec6d21>{4}</color> for 9s.",
             "descCN": "火系主控角色施放技能时，自身技能伤害提升<color=#ec6d21>{1}</color>，持续9秒，并获得1层「暗黑魔眼」，持续9秒，可叠加3层。\u000b火系主控角色造成技能伤害时，1/2/3层「暗黑魔眼」对目标附加：受到火系技能伤害提升<color=#ec6d21>{2}</color>/<color=#ec6d21>{3}</color>/<color=#ec6d21>{4}</color>，持续9秒。",
-            "descJP": "火属性の主力巡遊者がスキル発動時、9秒間、自身のスキルダメージが<color=#ec6d21>{1}</color>増加する。さらに9秒間持続する、魔なる瞳を獲得する。魔なる瞳は3回まで重複できる。\u000b火属性の巡遊者がスキルダメージを与えた時、付与されている魔なる瞳の数1/2/3に応じて、敵に以下の効果を付与する：9秒間、火属性のスキル被ダメージが<color=#ec6d21>{2}</color>/<color=#ec6d21>{3}</color>/<color=#ec6d21>{4}</color>増加する。",
+            "descJP": "火属性の主力巡遊者がスキル発動時、9秒間、自身のスキルダメージが<color=#ec6d21>{1}</color>増加する。さらに9秒間持続する、魔なる瞳を獲得する。魔なる瞳は3回まで重複できる。\u000b火属性の主力巡遊者がスキルダメージを与えた時、付与されている魔なる瞳の数1/2/3に応じて、敵に以下の効果を付与する：9秒間、火属性のスキル被ダメージが<color=#ec6d21>{2}</color>/<color=#ec6d21>{3}</color>/<color=#ec6d21>{4}</color>増加する。",
             "descKR": "불 속성 메인 캐릭터가 스킬을 시전하면 자신의 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다. 9초간 지속된다. 또한 「마안」을 1스택 획득한다. 9초간 지속되며, 최대 3스택 중첩된다. \u000b불 속성 메인 캐릭터가 스킬 피해를 입히면, 「마안」 1/2/3스택이 목표의 받는 불 속성 스킬 피해를 <color=#ec6d21>{2}</color>/<color=#ec6d21>{3}</color>/<color=#ec6d21>{4}</color> 증가시킨다. 9초간 지속된다.",
             "effectType": [
                 "Skill DMG (base)",
@@ -44570,7 +44570,7 @@
             "nameJP": "鉄の香り漂う愛情",
             "nameKR": "철과 사랑의 포옹",
             "desc": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a Support Terra Trekker is on the battlefield, increases this Skill DMG by <color=#ec6d21>{2}</color>.",
-            "descCN": "队伍中地系角色攻击力提升<color=#ec6d21>{1}</color>。\u000b任意地系角色造成技能伤害时，如果地系援护角色在场，本次技能提升<color=#ec6d21>{2}</color>。",
+            "descCN": "队伍中地系角色攻击力提升<color=#ec6d21>{1}</color>。\u000b任意地系角色造成技能伤害时，如果地系援护角色在场，本次技能伤害提升<color=#ec6d21>{2}</color>。",
             "descJP": "チーム内の地属性巡遊者の攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000bチーム内の地属性巡遊者がスキルダメージを敵に与える時、地属性の支援巡遊者がフィールドにいる場合、そのスキルダメージが追加で<color=#ec6d21>{2}</color>増加する。",
             "descKR": "팀 내 땅 속성 캐릭터의 공격력이 <color=#ec6d21>{1}</color> 증가한다. \u000b땅 속성 캐릭터가 스킬 피해를 입힐 때 땅 속성 지원 캐릭터가 필드에 있으면 이번 스킬의 피해가 <color=#ec6d21>{2}</color> 증가한다.",
             "effectType": [
@@ -47746,7 +47746,7 @@
             "nameKR": "예포 발사",
             "desc": "Increases the Main Ignis Trekker's Skill DMG by <color=#ec6d21>{1}</color>.\u000bIncreases Support Ignis Trekkers' Minion DMG by <color=#ec6d21>{2}</color>.",
             "descCN": "火系主控角色的技能伤害提升<color=#ec6d21>{1}</color>。\u000b火系援护角色的仆从伤害提升<color=#ec6d21>{2}</color>。",
-            "descJP": "火属性巡遊者のスキルダメージが<color=#ec6d21>{1}</color>上昇する。\u000b火属性の支援巡遊者の従者ダメージが<color=#ec6d21>{2}</color>増加する。",
+            "descJP": "火属性の主力巡遊者のスキルダメージが<color=#ec6d21>{1}</color>上昇する。\u000b火属性の支援巡遊者の従者ダメージが<color=#ec6d21>{2}</color>増加する。",
             "descKR": "불 속성 메인 캐릭터의 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다.\u000b불 속성 지원 캐릭터의 소환물 피해가 <color=#ec6d21>{2}</color> 증가한다.",
             "effectType": [
                 "Skill DMG (base)",
@@ -62932,7 +62932,7 @@
             "nameKR": "파도를 가르며",
             "desc": "When a Support Trekker deals Auto Attack DMG, they gain 1 stack of Voyage: increases Terra Auto Attack DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to 5 times.\u000bTerra Main Trekkers deal <color=#ec6d21>{3}</color> more Skill DMG to targets inflicted with Calibration.",
             "descCN": "援护角色造成普攻伤害时，自身获得1层「巡途」：地系普攻伤害提升<color=#ec6d21>{1}</color>，持续{2}秒，可叠加5层。\u000b地系主控角色对附带「定标」的目标造成的技能伤害提升<color=#ec6d21>{3}</color>。",
-            "descJP": "支援巡遊者が通常攻撃ダメージを与えた時、自身に活路を1付与する。活路：{2}秒間、地属性の通常攻撃ダメージが<color=#ec6d21>{1}</color>増加する。この効果は最大5回まで重複できる。\u000b地属性の主力巡遊者は標定点の付いた敵に与えるスキルダメージが<color=#ec6d21>{3}</color>増加する。",
+            "descJP": "支援巡遊者が通常攻撃でダメージを与えた時、自身に活路を1付与する。活路：{2}秒間、地属性の通常攻撃ダメージが<color=#ec6d21>{1}</color>増加する。この効果は最大5回まで重複できる。\u000b地属性の主力巡遊者は標定点の付いた敵に与えるスキルダメージが<color=#ec6d21>{3}</color>増加する。",
             "descKR": "지원 캐릭터가 일반 공격 피해를 입히면, 자신이 「순항」을 1스택 획득해, 땅 속성 일반 공격 피해가 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속되며, 최대 5스택 중첩된다. \u000b땅 속성 메인 캐릭터가 「표식 지정」을 보유한 목표에게 입히는 스킬 피해가 <color=#ec6d21>{3}</color> 증가한다.",
             "effectType": [
                 "ELEMENTTYPE_:(Terra) Auto Attack DMG"
@@ -64122,9 +64122,11 @@
         "mainSkill": {
             "id": 4070,
             "name": "Labor of Love",
+            "nameCN": "乐在其中",
+            "nameJP": "幸せの秘密",
             "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Mapleflame: increases Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Mapleflame deals Skill DMG, increases the target's Ignis Skill DMG Taken by <color=#ec6d21>{3}</color> and Ignis Auto Attack DMG Taken by <color=#ec6d21>{4}</color> for {5}s.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "主控角色获得护盾时，火系均衡角色获得「枫火」：火系伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。\u000b附带「枫火」的角色造成技能伤害时，使目标受到火系技能伤害提升<color=#ec6d21>{3}</color>，受到火系普攻伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。",
+            "descJP": "主力巡遊者がシールドを獲得した時、火属性のバランサー巡遊者は楓火を獲得する。楓火：{2}秒間、火属性ダメージが<color=#ec6d21>{1}</color>増加する。\u000b楓火を保有する巡遊者がスキルダメージを与えた時、{5}秒間、その敵の火属性のスキル被ダメージが<color=#ec6d21>{3}</color>、火属性の通常攻撃被ダメージが<color=#ec6d21>{4}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "Ignis DMG (base)",
@@ -64144,9 +64146,11 @@
         "secondarySkill1": {
             "id": 40701,
             "name": "Maple Waltz",
+            "nameCN": "红枫漫舞",
+            "nameJP": "舞い散る楓葉",
             "desc": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bAfter an Ignis Versatile Trekker deals Skill DMG, increases Skill Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{2}</color> for {3}s.\u000bAfter an Ignis Versatile Trekker deals Auto Attack DMG, increases Auto Attack Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{4}</color> for {5}s.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "全队火系伤害提升<color=#ec6d21>{1}</color>。\u000b火系均衡角色造成技能伤害后，队伍内火系角色和花令旅团成员造成的技能暴击伤害提升<color=#ec6d21>{2}</color>，持续{3}秒。\u000b火系均衡角色造成普攻伤害后，队伍内火系角色和花令旅团成员造成的普攻暴击伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。",
+            "descJP": "チーム全体の火属性ダメージが<color=#ec6d21>{1}</color>増加する。\u000b火属性のバランサー巡遊者がスキルダメージを与えた時、{3}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者のスキル会心ダメージが<color=#ec6d21>{2}</color>増加する。\u000b火属性のバランサー巡遊者が通常攻撃ダメージを与えた時、{5}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者の通常攻撃会心ダメージが<color=#ec6d21>{4}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "Skill Crit DMG (base)",
@@ -64187,9 +64191,11 @@
         "secondarySkill2": {
             "id": 40702,
             "name": "Tapestry of Flame",
+            "nameCN": "炽焰锦簇",
+            "nameJP": "咲き誇る炎",
             "desc": "When a Versatile Trekker gains Mapleflame, increases Auto Attack and Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "均衡角色获得「枫火」时，队伍内火系角色和花令旅团成员造成的普攻和技能伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。",
+            "descJP": "バランサー巡遊者が楓火を獲得した時、{2}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者が与える通常攻撃ダメージとスキルダメージが<color=#ec6d21>{1}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "Auto Attack DMG (base)",
@@ -64747,9 +64753,11 @@
         "mainSkill": {
             "id": 4071,
             "name": "Welcome Home",
+            "nameCN": "欢迎回家",
+            "nameJP": "おかえりなさい",
             "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Hearthfire: increases ATK by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Hearthfire deals Auto Attack DMG, increases the Ignis Main Trekker's Skill DMG by <color=#ec6d21>{3}</color> for {4}s.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "主控角色获得护盾时，火系均衡角色获得「炬火」：攻击力提升<color=#ec6d21>{1}</color>，持续{2}秒。\u000b附带「炬火」的角色造成普攻伤害时，火系主控角色造成的技能伤害提升<color=#ec6d21>{3}</color>，持续{4}秒。",
+            "descJP": "主力巡遊者がシールドを獲得した時、火属性のバランサー巡遊者は炬火を獲得する。\u000b炬火：{2}秒間、攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000b炬火を保有する巡遊者が通常攻撃ダメージを与えた時、{4}秒間、火属性の主力巡遊者が与えるスキルダメージが<color=#ec6d21>{3}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "ATK (%)",
@@ -64768,9 +64776,11 @@
         "secondarySkill1": {
             "id": 40711,
             "name": "Kindled as One",
+            "nameCN": "聚火成炬",
+            "nameJP": "炎を束ねて",
             "desc": "Increases ATK of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color>.\u000bHearthfire gains an additional effect: increases Auto Attack DMG by <color=#ec6d21>{2}</color>.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "队伍中火系角色和花令旅团成员攻击力提升<color=#ec6d21>{1}</color>。\u000b「炬火」获得额外效果：普攻伤害提升<color=#ec6d21>{2}</color>。",
+            "descJP": "チーム内の火属性巡遊者と「花咲旅団」巡遊者の攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000b炬火に追加効果が付与される：自身の通常攻撃ダメージが<color=#ec6d21>{2}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "ATK (%)",
@@ -64810,9 +64820,11 @@
         "secondarySkill2": {
             "id": 40712,
             "name": "Guiding Hearthlight",
+            "nameCN": "灯火归途",
+            "nameJP": "帰路を照らす灯",
             "desc": "When a Versatile Trekker gains Hearthfire, increases Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
-            "descCN": "undefined",
-            "descJP": "undefined",
+            "descCN": "均衡角色获得「炬火」时，队伍内火系角色和花令旅团成员造成的技能伤害提升<color=#ec6d21>{1}</color>，持续{2}秒。",
+            "descJP": "バランサー巡遊者が炬火を獲得した時、{2}秒間、チーム内の火属性巡遊者と「花咲旅団」巡遊者が与えるスキルダメージが<color=#ec6d21>{1}</color>増加する。",
             "descKR": "undefined",
             "effectType": [
                 "Skill DMG (base)"
