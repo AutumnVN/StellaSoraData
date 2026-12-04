@@ -9488,7 +9488,8 @@
         "char": [
             "Nazuka",
             "Fuyuka",
-            "Nazuna"
+            "Nazuna",
+            "Kaede"
         ],
         "source": [
             "Shadow Siege",
@@ -14205,7 +14206,7 @@
             "nameCN": "蒸汽清香",
             "nameJP": "ヴェイパーブレス",
             "nameKR": "훈연의 향기",
-            "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bIf the main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
+            "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bWhen any Aqua Trekker deals Skill DMG, if the Main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
             "descCN": "队伍中水系角色的技能伤害提升<color=#ec6d21>{1}</color>。\u000b任意水系角色造成技能伤害时，如果主控角色生命高于{2}，本次伤害提升<color=#ec6d21>{3}</color>。",
             "descJP": "チーム内の水属性巡遊者のスキルダメージが<color=#ec6d21>{1}</color>増加する。\u000bチーム内の水属性巡遊者のスキルダメージを敵に与える時、主力巡遊者のHPが{2}を超えている場合、そのダメージが<color=#ec6d21>{3}</color>増加する。",
             "descKR": "팀 내 물 속성 캐릭터의 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다. \u000b물 속성 캐릭터가 스킬 피해를 입히고 메인 캐릭터의 HP가 {2}보다 높으면 이번 피해가 <color=#ec6d21>{3}</color> 증가한다.",
@@ -24222,7 +24223,7 @@
             "addAttrType": [],
             "effectData": [
                 "GETBUFF, MAINCONTROL_PLAYER, CERTAINBUFFID, 4001041 | SELF, DEFAULT | FULL_TEAM, ACTORELEMENTTYPE, Ignis",
-                "HITTING, SELF, DEFAULT | ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4 | SELF, DEFAULT"
+                "HITTING, SELF, DEFAULT | ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4,7,8 | SELF, DEFAULT"
             ],
             "buffIcon": [
                 "No Icon"
@@ -30638,7 +30639,7 @@
             ],
             "effectData": [
                 "HITTING, SELF, ACTORELEMENTTYPE, Aqua | MAINCONTROL_PLAYER, HAVE_SHIELD, AND, MAINCONTROL_PLAYER, ACTORELEMENTTYPE | SELF, ACTORELEMENTTYPE, Aqua",
-                "HITTING, SELF, ACTORELEMENTTYPE, Aqua, AND, SELF, SELF_BE_MAINCONTROL | ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4 | SELF, DEFAULT"
+                "HITTING, SELF, ACTORELEMENTTYPE, Aqua, AND, SELF, SELF_BE_MAINCONTROL | ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4,7,8 | SELF, DEFAULT"
             ],
             "buffIcon": [],
             "params": "4%,3%/8%,6%/12%,9%/16%,12%/20%,15%",
@@ -31812,7 +31813,9 @@
             "Skills",
             "Shield"
         ],
-        "char": [],
+        "char": [
+            "Leafia"
+        ],
         "source": [
             "A Finale Echoing",
             "AFE",
@@ -32445,7 +32448,8 @@
         "char": [
             "Nazuka",
             "Fuyuka",
-            "Nazuna"
+            "Nazuna",
+            "Kaede"
         ],
         "source": [
             "A Finale Echoing",
@@ -33084,12 +33088,12 @@
         ],
         "source": [
             "Signature",
-            "Limited",
-            "Premium",
+            "Permanent",
+            "Standard",
             "Recruit",
             "Gacha",
             "Banner",
-            "p2w"
+            "f2p"
         ],
         "mainSkill": {
             "id": 4015,
@@ -34365,7 +34369,7 @@
             "nameCN": "花火",
             "nameJP": "ハナビ",
             "nameKR": "불꽃",
-            "desc": "The main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, increases the main Ignis Trekker's Ignis Auto Attack DMG to targets by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
+            "desc": "The Main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the Main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, the Main Ignis Trekker's Auto Attack DMG inflicts the following on the target: increases Ignis Auto Attack DMG taken by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
             "descCN": "火系主控角色施放技能后，获得{1}层「爆焰」：每层使普攻伤害提升<color=#ec6d21>{2}</color>，可叠加{3}层。火系主控角色每消耗1枚弹药，额外获得1层。\u000b「爆焰」满层时，火系主控角色的普攻伤害对目标附加：受到火系普攻伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。{6}秒后清空全部「爆焰」。",
             "descJP": "火属性の主力巡遊者のスキル発動後、爆炎を{1}獲得する。火属性の主力巡遊者が弾丸を1発消費するたびに、爆炎を追加で1獲得する。爆炎1につき、通常攻撃ダメージが<color=#ec6d21>{2}</color>増加する。爆炎は{3}回重複できる。\u000b爆炎が上限に達した時、火属性の主力巡遊者の通常攻撃ダメージは{5}秒間、敵の火属性の通常攻撃被ダメージを<color=#ec6d21>{4}</color>増加させる。爆炎が上限に達した{6}秒後、すべての爆炎がリセットされる。",
             "descKR": "불 속성 메인 캐릭터가 스킬을 시전한 후, 「폭염」 {1} 스택을 획득한다. 1스택마다 일반 공격 피해가 <color=#ec6d21>{2}</color> 증가하고, 최대 {3}스택 중첩된다. 불 속성 메인 캐릭터가 탄약을 1개 소모할 때마다 1스택을 추가로 획득한다. \u000b「폭염」이 최고 스택이 되면, 불 속성 메인 캐릭터의 일반 공격 피해로 목표가 받는 불 속성 일반 공격 피해가 <color=#ec6d21>{4}</color> 증가한다. {5}초간 지속된다. {6}초 후 모든 「폭염」이 제거된다.",
@@ -36887,7 +36891,10 @@
             "DMG RES"
         ],
         "char": [
-            "Fuyuka"
+            "Nazuka",
+            "Fuyuka",
+            "Nazuna",
+            "Kaede"
         ],
         "source": [
             "Cataclysm Survivor",
@@ -39514,7 +39521,7 @@
             ],
             "addAttrType": [],
             "effectData": [
-                "HITTING, ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4 | SELF, ACTORELEMENTTYPE, Aqua | SELF, DEFAULT"
+                "HITTING, ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4,7,8 | SELF, ACTORELEMENTTYPE, Aqua | SELF, DEFAULT"
             ],
             "buffIcon": [],
             "params": "12%/24%/36%/48%/60%",
@@ -42651,7 +42658,7 @@
             "addAttrType": [],
             "effectData": [
                 "GETBUFF, MAINCONTROL_PLAYER, CERTAINBUFFID, 4031041 | SELF, DEFAULT | FULL_TEAM_AND_SUMMONED, DEFAULT",
-                "HITTING, ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4 | SELF, DEFAULT | SELF, DEFAULT"
+                "HITTING, ENEMY, CERTAIN_MONSTER_EPICTYPE, 2,3,4,7,8 | SELF, DEFAULT | SELF, DEFAULT"
             ],
             "buffIcon": [
                 "No Icon"
@@ -43968,7 +43975,7 @@
             "nameCN": "埋葬过去",
             "nameJP": "過去の遺物",
             "nameKR": "묻힌 과거",
-            "desc": "When the target is killed, if the main Trekker is inflicted with Boulder, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+            "desc": "When the target is eliminated, if the Main Trekker is inflicted with Boulder, increases Terra squadmates' Skill DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
             "descCN": "目标被消灭时，如果主控角色附带「磐石」，队伍中地系角色提升<color=#ec6d21>{1}</color>技能伤害，持续{2}秒，可叠加{3}层。",
             "descJP": "敵を撃破時、主力巡遊者に盤石が付与されている場合、{2}秒間、チーム内の地属性巡遊者のスキルダメージが<color=#ec6d21>{1}</color>増加する。この効果は{3}回重複できる。",
             "descKR": "목표가 처치될 때 메인 캐릭터가 「반석」을 보유한 경우, 팀 내 땅 속성 캐릭터의 스킬 피해가 <color=#ec6d21>{1}</color> 증가한다. {2}초간 지속되며, 최대 {3}스택 중첩된다.",
@@ -44562,7 +44569,7 @@
             "nameCN": "铁与爱的怀抱",
             "nameJP": "鉄の香り漂う愛情",
             "nameKR": "철과 사랑의 포옹",
-            "desc": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a support Terra Trekker is on the battlefield, increases the Skill DMG by <color=#ec6d21>{2}</color>.",
+            "desc": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a Support Terra Trekker is on the battlefield, increases this Skill DMG by <color=#ec6d21>{2}</color>.",
             "descCN": "队伍中地系角色攻击力提升<color=#ec6d21>{1}</color>。\u000b任意地系角色造成技能伤害时，如果地系援护角色在场，本次技能提升<color=#ec6d21>{2}</color>。",
             "descJP": "チーム内の地属性巡遊者の攻撃力が<color=#ec6d21>{1}</color>上昇する。\u000bチーム内の地属性巡遊者がスキルダメージを敵に与える時、地属性の支援巡遊者がフィールドにいる場合、そのスキルダメージが追加で<color=#ec6d21>{2}</color>増加する。",
             "descKR": "팀 내 땅 속성 캐릭터의 공격력이 <color=#ec6d21>{1}</color> 증가한다. \u000b땅 속성 캐릭터가 스킬 피해를 입힐 때 땅 속성 지원 캐릭터가 필드에 있으면 이번 스킬의 피해가 <color=#ec6d21>{2}</color> 증가한다.",
@@ -49674,7 +49681,7 @@
             "nameCN": "春华亦需滋养",
             "nameJP": "好奇心の誘惑",
             "nameKR": "봄빛 아래 보살핌",
-            "desc": "After the main Terra Trekker deals DMG to targets inflicted with Spring Blossom {1} times, increases Terra squadmates' Skill DMG by <color=#ec6d21>{2}</color> for {3}s.",
+            "desc": "After the Main Terra Trekker deals Skill DMG to targets inflicted with Spring Blossom {1} times, increases Terra squadmates' Skill DMG by <color=#ec6d21>{2}</color> for {3}s.",
             "descCN": "地系主控角色对附带「春华」的目标累计造成{1}次技能伤害后，队伍中地系角色造成的技能伤害提升<color=#ec6d21>{2}</color>，持续{3}秒。",
             "descJP": "地属性の主力巡遊者が春華が付与された敵に累計{1}回スキルダメージを与えた時から{3}秒間、チーム内の地属性巡遊者のスキルダメージが<color=#ec6d21>{2}</color>増加する。",
             "descKR": "땅 속성 메인 캐릭터가 「봄빛」을 보유한 목표에게 스킬 피해를 누적 {1}회 입힌 후, 팀 내 땅 속성 캐릭터가 입히는 스킬 피해가 <color=#ec6d21>{2}</color> 증가한다. {3}초간 지속된다.",
@@ -50308,7 +50315,7 @@
             "nameCN": "浮月蜃景",
             "nameJP": "戦場の花",
             "nameKR": "떠오르는 달의 신기루",
-            "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for {1}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Burn#2028#, increases own Skill Crit Rate by <color=#ec6d21>{2}</color> for {3}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark to activate the effects of ##Dark Shackles#2020#, increases own Auto Attack Crit DMG by <color=#ec6d21>{4}</color> for {5}s.",
+            "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for {1}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Burn#2028#, increases own Skill Crit Rate by <color=#ec6d21>{2}</color> for {3}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Shackles#2020#, increases own Skill Crit DMG by <color=#ec6d21>{4}</color> for {5}s.",
             "descCN": "暗系均衡角色对附带满层「暗樱」的目标造成绝招伤害时，暗系主控角色获得「花筵」，持续{1}秒。\u000b附带「花筵」的暗系主控角色触发印记造成##暗灼#2028#效果时，自身技能暴击率提升<color=#ec6d21>{2}</color>，持续{3}秒。\u000b附带「花筵」的暗系主控角色触发印记造成##暗锁#2020#效果时，自身技能暴击伤害提升<color=#ec6d21>{4}</color>，持续{5}秒。",
             "descJP": "闇属性のバランサー巡遊者が、上限に達した夜桜を付与された敵に必殺技ダメージを与えた時、{1}秒間、闇属性の主力巡遊者は花宴を獲得する。\u000b花宴が付与されている闇属性の主力巡遊者が印を発動させ、敵に##暗灼#2028#を与えた時、{3}秒間、自身のスキル会心率が<color=#ec6d21>{2}</color>上昇する。\u000b花宴が付与されている闇属性の主力巡遊者が印を発動させ、敵に##暗鎖#2020#を与えた時、{5}秒間、自身のスキル会心ダメージが<color=#ec6d21>{4}</color>増加する。",
             "descKR": "어둠 속성 밸런스 캐릭터가 최대 스택의 「밤벚꽃」을 보유한 목표에게 필살기 피해를 입히면, 어둠 속성 메인 캐릭터가 「꽃의 연회」를 획득한다. {1}초간 지속된다. \u000b「꽃의 연회」를 보유한 어둠 속성 메인 캐릭터가 표식을 발동해 ##어둠 작열#2028# 효과를 입히면, 자신의 스킬 치명타율이 <color=#ec6d21>{2}</color> 증가한다. {3}초간 지속된다. \u000b「꽃의 연회」를 보유한 어둠 속성 메인 캐릭터가 표식을 발동해 ##어둠 사슬#2020# 효과를 입히면 자신의 스킬 치명타 피해가 <color=#ec6d21>{4}</color> 증가한다. {5}초간 지속된다.",
@@ -64086,6 +64093,1254 @@
             {
                 "Phantom Step Remnant": 126,
                 "Frenzied Waltz Essence": 66,
+                "Dorra": 1513800
+            }
+        ]
+    },
+    "214070": {
+        "id": 214070,
+        "name": "Labor of Love",
+        "star": 5,
+        "element": "Ignis",
+        "tag": [
+            "Element",
+            "Skills",
+            "Auto Attack"
+        ],
+        "char": [
+            "Kaede"
+        ],
+        "source": [
+            "Signature",
+            "Limited",
+            "Premium",
+            "Recruit",
+            "Gacha",
+            "Banner",
+            "p2w"
+        ],
+        "mainSkill": {
+            "id": 4070,
+            "name": "Labor of Love",
+            "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Mapleflame: increases Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Mapleflame deals Skill DMG, increases the target's Ignis Skill DMG Taken by <color=#ec6d21>{3}</color> and Ignis Auto Attack DMG Taken by <color=#ec6d21>{4}</color> for {5}s.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "Ignis DMG (base)",
+                "ELEMENTTYPE_:(Ignis) Skill DMG Taken",
+                "ELEMENTTYPE_:(Ignis) Auto Attack DMG Taken"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "Icon_DiscBuff_214070_Buff",
+                "Icon_CommonBuff_DefenseDown"
+            ],
+            "params": "30%,15,15%,10%,6/36%,15,18%,12%,6/42%,15,21%,14%,6/48%,15,24%,16%,6/54%,15,27%,18%,6/60%,15,30%,20%,6",
+            "icon": "DiscSkill_214070",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "secondarySkill1": {
+            "id": 40701,
+            "name": "Maple Waltz",
+            "desc": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bAfter an Ignis Versatile Trekker deals Skill DMG, increases Skill Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{2}</color> for {3}s.\u000bAfter an Ignis Versatile Trekker deals Auto Attack DMG, increases Auto Attack Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{4}</color> for {5}s.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "Skill Crit DMG (base)",
+                "Normal Attack Crit DMG (base)",
+                "Ignis DMG (base)"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "No Icon"
+            ],
+            "params": "4%,15%,5,15%,5/8%,20%,5,20%,5/12%,25%,5,25%,5/16%,30%,5,30%,5/20%,35%,5,35%,5",
+            "requirements": [
+                {
+                    "Melody of Pummel": 10,
+                    "Melody of Ignis": 10
+                },
+                {
+                    "Melody of Pummel": 25,
+                    "Melody of Ignis": 25
+                },
+                {
+                    "Melody of Pummel": 40,
+                    "Melody of Ignis": 40
+                },
+                {
+                    "Melody of Pummel": 55,
+                    "Melody of Ignis": 55
+                },
+                {
+                    "Melody of Pummel": 70,
+                    "Melody of Ignis": 70
+                }
+            ],
+            "icon": "DiscSkill_3",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "secondarySkill2": {
+            "id": 40702,
+            "name": "Tapestry of Flame",
+            "desc": "When a Versatile Trekker gains Mapleflame, increases Auto Attack and Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "Auto Attack DMG (base)",
+                "Skill DMG (base)"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "No Icon"
+            ],
+            "params": "9%,15/18%,15/27%,15/36%,15/45%,15",
+            "requirements": [
+                {
+                    "Melody of Pummel": 15,
+                    "Melody of Luck": 15,
+                    "Melody of Ignis": 15
+                },
+                {
+                    "Melody of Pummel": 30,
+                    "Melody of Luck": 30,
+                    "Melody of Ignis": 30
+                },
+                {
+                    "Melody of Pummel": 45,
+                    "Melody of Luck": 45,
+                    "Melody of Ignis": 45
+                },
+                {
+                    "Melody of Pummel": 60,
+                    "Melody of Luck": 60,
+                    "Melody of Ignis": 60
+                },
+                {
+                    "Melody of Pummel": 75,
+                    "Melody of Luck": 75,
+                    "Melody of Ignis": 75
+                }
+            ],
+            "icon": "DiscSkill_4",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "supportNote": [
+            {
+                "Melody of Pummel": 2,
+                "Melody of Ignis": 4
+            },
+            {
+                "Melody of Pummel": 2,
+                "Melody of Ignis": 5
+            },
+            {
+                "Melody of Pummel": 2,
+                "Melody of Ignis": 6
+            },
+            {
+                "Melody of Pummel": 3,
+                "Melody of Ignis": 6
+            },
+            {
+                "Melody of Pummel": 3,
+                "Melody of Ignis": 7
+            },
+            {
+                "Melody of Pummel": 3,
+                "Melody of Ignis": 8
+            },
+            {
+                "Melody of Pummel": 4,
+                "Melody of Ignis": 8
+            },
+            {
+                "Melody of Pummel": 4,
+                "Melody of Ignis": 9
+            },
+            {
+                "Melody of Pummel": 4,
+                "Melody of Ignis": 10
+            }
+        ],
+        "stat": [
+            {
+                "ATK": 15,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 20,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 24,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 29,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 33,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 38,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 42,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 47,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 51,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 56,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 67,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 71,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 76,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 80,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 85,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 89,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 94,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 98,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 103,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 107,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 112,
+                "Ignis DMG": "3%"
+            },
+            {
+                "ATK": 134,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 138,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 143,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 147,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 152,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 156,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 161,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 165,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 170,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 174,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 179,
+                "Ignis DMG": "5%"
+            },
+            {
+                "ATK": 215,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 219,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 224,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 228,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 233,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 237,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 242,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 246,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 251,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 255,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 260,
+                "Ignis DMG": "7%"
+            },
+            {
+                "ATK": 312,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 316,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 321,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 325,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 330,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 334,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 339,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 343,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 348,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 352,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 357,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 428,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 433,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 437,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 442,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 446,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 451,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 455,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 460,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 464,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 469,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 473,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 568,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 572,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 577,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 581,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 586,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 590,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 595,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 599,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 604,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 608,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 613,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 735,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 740,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 744,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 749,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 753,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 758,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 762,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 767,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 771,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 776,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 780,
+                "Ignis DMG": "13%"
+            },
+            {
+                "ATK": 936,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 941,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 945,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 950,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 954,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 959,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 963,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 968,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 972,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 977,
+                "Ignis DMG": "15%"
+            },
+            {
+                "ATK": 981,
+                "Ignis DMG": "15%"
+            }
+        ],
+        "dupe": [
+            {
+                "ATK": 130
+            },
+            {
+                "ATK": 260
+            },
+            {
+                "ATK": 390
+            },
+            {
+                "ATK": 520
+            },
+            {
+                "ATK": 650
+            }
+        ],
+        "upgrade": [
+            {
+                "Faint Light Breath": 6,
+                "Dorra": 10700
+            },
+            {
+                "Faint Light Breath": 6,
+                "Emberflies Soul": 13,
+                "Dorra": 26700
+            },
+            {
+                "Faint Light Breath": 13,
+                "Emberflies Soul": 20,
+                "Dorra": 59900
+            },
+            {
+                "Faint Light Breath": 20,
+                "Emberflies Soul": 33,
+                "Dorra": 89900
+            },
+            {
+                "Faint Light Breath": 26,
+                "Emberflies Soul": 53,
+                "Dorra": 197200
+            },
+            {
+                "Faint Light Breath": 40,
+                "Emberflies Soul": 73,
+                "Evernight Essence": 26,
+                "Dorra": 393700
+            },
+            {
+                "Emberflies Soul": 100,
+                "Evernight Essence": 40,
+                "Dorra": 756300
+            },
+            {
+                "Emberflies Soul": 126,
+                "Evernight Essence": 66,
+                "Dorra": 1513800
+            }
+        ]
+    },
+    "214071": {
+        "id": 214071,
+        "name": "Welcome Back",
+        "star": 5,
+        "element": "Ignis",
+        "tag": [
+            "ATK",
+            "Skills",
+            "Auto Attack"
+        ],
+        "char": [
+            "Kaede",
+            "Nazuka",
+            "Fuyuka",
+            "Nazuna"
+        ],
+        "source": [
+            "Event",
+            "Shop",
+            "f2p"
+        ],
+        "mainSkill": {
+            "id": 4071,
+            "name": "Welcome Home",
+            "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Hearthfire: increases ATK by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Hearthfire deals Auto Attack DMG, increases the Ignis Main Trekker's Skill DMG by <color=#ec6d21>{3}</color> for {4}s.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "ATK (%)",
+                "ELEMENTTYPE_:(Ignis) Skill DMG"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "Icon_DiscBuff_214071_Buff",
+                "No Icon"
+            ],
+            "params": "6%,15,7.5%,15/7.2%,15,9%,15/8.4%,15,10.5%,15/9.6%,15,12%,15/10.8%,15,13.5%,15/12%,15,15%,15",
+            "icon": "DiscSkill_214071",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "secondarySkill1": {
+            "id": 40711,
+            "name": "Kindled as One",
+            "desc": "Increases ATK of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color>.\u000bHearthfire gains an additional effect: increases Auto Attack DMG by <color=#ec6d21>{2}</color>.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "ATK (%)",
+                "ELEMENTTYPE_:(Ignis) Auto Attack DMG"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "No Icon"
+            ],
+            "params": "2%,3%/4%,6%/6%,9%/8%,12%/10%,15%",
+            "requirements": [
+                {
+                    "Melody of Burst": 10,
+                    "Melody of Ignis": 10
+                },
+                {
+                    "Melody of Burst": 25,
+                    "Melody of Ignis": 25
+                },
+                {
+                    "Melody of Burst": 40,
+                    "Melody of Ignis": 40
+                },
+                {
+                    "Melody of Burst": 55,
+                    "Melody of Ignis": 55
+                },
+                {
+                    "Melody of Burst": 70,
+                    "Melody of Ignis": 70
+                }
+            ],
+            "icon": "DiscSkill_4",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "secondarySkill2": {
+            "id": 40712,
+            "name": "Guiding Hearthlight",
+            "desc": "When a Versatile Trekker gains Hearthfire, increases Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
+            "descCN": "undefined",
+            "descJP": "undefined",
+            "descKR": "undefined",
+            "effectType": [
+                "Skill DMG (base)"
+            ],
+            "addAttrType": [],
+            "effectData": [],
+            "buffIcon": [
+                "No Icon"
+            ],
+            "params": "5%,15/10%,15/15%,15/20%,15/25%,15",
+            "requirements": [
+                {
+                    "Melody of Pummel": 15,
+                    "Melody of Skill": 15,
+                    "Melody of Ignis": 15
+                },
+                {
+                    "Melody of Pummel": 30,
+                    "Melody of Skill": 30,
+                    "Melody of Ignis": 30
+                },
+                {
+                    "Melody of Pummel": 45,
+                    "Melody of Skill": 45,
+                    "Melody of Ignis": 45
+                },
+                {
+                    "Melody of Pummel": 60,
+                    "Melody of Skill": 60,
+                    "Melody of Ignis": 60
+                },
+                {
+                    "Melody of Pummel": 75,
+                    "Melody of Skill": 75,
+                    "Melody of Ignis": 75
+                }
+            ],
+            "icon": "DiscSkill_1",
+            "iconBg": "db_DiscSkill_1"
+        },
+        "supportNote": [
+            {
+                "Melody of Burst": 3,
+                "Melody of Ignis": 3
+            },
+            {
+                "Melody of Burst": 3,
+                "Melody of Ignis": 4
+            },
+            {
+                "Melody of Burst": 4,
+                "Melody of Ignis": 4
+            },
+            {
+                "Melody of Burst": 4,
+                "Melody of Ignis": 5
+            },
+            {
+                "Melody of Burst": 5,
+                "Melody of Ignis": 5
+            },
+            {
+                "Melody of Burst": 5,
+                "Melody of Ignis": 6
+            },
+            {
+                "Melody of Burst": 6,
+                "Melody of Ignis": 6
+            },
+            {
+                "Melody of Burst": 6,
+                "Melody of Ignis": 7
+            },
+            {
+                "Melody of Burst": 7,
+                "Melody of Ignis": 7
+            }
+        ],
+        "stat": [
+            {
+                "ATK": 14,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 18,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 22,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 26,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 30,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 34,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 38,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 42,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 46,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 50,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 60,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 64,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 68,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 72,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 77,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 80,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 85,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 88,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 93,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 96,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 101,
+                "Ignis DMG": "2%"
+            },
+            {
+                "ATK": 121,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 124,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 129,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 132,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 137,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 140,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 145,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 149,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 153,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 157,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 161,
+                "Ignis DMG": "4%"
+            },
+            {
+                "ATK": 194,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 197,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 202,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 205,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 210,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 213,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 218,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 221,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 226,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 230,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 234,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 281,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 284,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 289,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 293,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 297,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 301,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 305,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 309,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 313,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 317,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 321,
+                "Ignis DMG": "6%"
+            },
+            {
+                "ATK": 385,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 390,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 393,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 398,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 401,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 406,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 410,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 414,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 418,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 422,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 426,
+                "Ignis DMG": "8%"
+            },
+            {
+                "ATK": 511,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 515,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 519,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 523,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 527,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 531,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 536,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 539,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 544,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 547,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 552,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 662,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 666,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 670,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 674,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 678,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 682,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 686,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 690,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 694,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 698,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 702,
+                "Ignis DMG": "10%"
+            },
+            {
+                "ATK": 842,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 847,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 851,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 855,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 859,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 863,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 867,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 871,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 875,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 879,
+                "Ignis DMG": "12%"
+            },
+            {
+                "ATK": 883,
+                "Ignis DMG": "12%"
+            }
+        ],
+        "dupe": [
+            {
+                "ATK": 130
+            },
+            {
+                "ATK": 260
+            },
+            {
+                "ATK": 390
+            },
+            {
+                "ATK": 520
+            },
+            {
+                "ATK": 650
+            }
+        ],
+        "upgrade": [
+            {
+                "Duloos Breath": 6,
+                "Dorra": 10700
+            },
+            {
+                "Duloos Breath": 6,
+                "Duloos Soul Remnant": 13,
+                "Dorra": 26700
+            },
+            {
+                "Duloos Breath": 13,
+                "Duloos Soul Remnant": 20,
+                "Dorra": 59900
+            },
+            {
+                "Duloos Breath": 20,
+                "Duloos Soul Remnant": 33,
+                "Dorra": 89900
+            },
+            {
+                "Duloos Breath": 26,
+                "Duloos Soul Remnant": 53,
+                "Dorra": 197200
+            },
+            {
+                "Duloos Breath": 40,
+                "Duloos Soul Remnant": 73,
+                "Duloos Essence": 26,
+                "Dorra": 393700
+            },
+            {
+                "Duloos Soul Remnant": 100,
+                "Duloos Essence": 40,
+                "Dorra": 756300
+            },
+            {
+                "Duloos Soul Remnant": 126,
+                "Duloos Essence": 66,
                 "Dorra": 1513800
             }
         ]
